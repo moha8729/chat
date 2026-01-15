@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Akari Sushi House</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <div class="logo">Akari Sushi House</div>
+        <div class="nav-links">
+          <a href="#menu">Menu</a>
+          <a href="#takeaway">Takeaway</a>
+          <a href="#allyoucaneat">All You Can Eat</a>
+          <a href="#reserve">Reserve</a>
+        </div>
+      </nav>
+      <div class="hero-content">
+        <p class="eyebrow">Fresh daily · Crafted by hand</p>
+        <h1>Sushi, sashimi, and bowls made for every craving.</h1>
+        <p class="hero-sub">
+          Enjoy our dine-in all you can eat experience or order our takeaway sushi trays for home,
+          office, or celebrations.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#takeaway">Order Takeaway</a>
+          <a class="btn secondary" href="#allyoucaneat">Book AYCE</a>
+        </div>
+        <div class="hero-badges">
+          <span>Lunch sets from €12</span>
+          <span>AYCE dinner €29.90</span>
+          <span>Takeaway ready in 25 min</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="menu" class="section">
+        <div class="section-title">
+          <p class="eyebrow">Signature menu</p>
+          <h2>What’s rolling today</h2>
+        </div>
+        <div class="menu-grid">
+          <article class="card">
+            <h3>Sunset Salmon Roll</h3>
+            <p>Salmon, avocado, cucumber, yuzu mayo, sesame.</p>
+            <span>€10.50</span>
+          </article>
+          <article class="card">
+            <h3>Spicy Tuna Crunch</h3>
+            <p>Bluefin tuna, tempura flakes, chili miso.</p>
+            <span>€11.50</span>
+          </article>
+          <article class="card">
+            <h3>Garden Veggie Maki</h3>
+            <p>Carrot, asparagus, shiitake, pickled radish.</p>
+            <span>€8.50</span>
+          </article>
+          <article class="card">
+            <h3>Akari Signature Bowl</h3>
+            <p>Salmon, tuna, rice, wakame, soy pearls.</p>
+            <span>€14.00</span>
+          </article>
+          <article class="card">
+            <h3>Hotate Sashimi</h3>
+            <p>Seared scallop, citrus ponzu, micro herbs.</p>
+            <span>€13.00</span>
+          </article>
+          <article class="card">
+            <h3>Matcha Mochi</h3>
+            <p>Green tea mochi, vanilla bean cream.</p>
+            <span>€6.00</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="takeaway" class="section takeaway">
+        <div>
+          <p class="eyebrow">Takeaway & delivery</p>
+          <h2>Sushi to go, packed fresh</h2>
+          <p>
+            Pre-order online and collect at our takeaway window, or have it delivered within 5 km.
+            Every tray includes wasabi, soy, ginger, and chopsticks.
+          </p>
+          <ul class="list">
+            <li>Family sushi trays from 32 pieces</li>
+            <li>Warm rice bowls and miso soup available</li>
+            <li>Corporate catering with 24h notice</li>
+          </ul>
+        </div>
+        <div class="takeaway-box">
+          <h3>Takeaway Hours</h3>
+          <p>Mon - Fri: 11:30 - 21:30</p>
+          <p>Sat - Sun: 12:00 - 22:30</p>
+          <button class="btn primary" type="button">Start Order</button>
+        </div>
+      </section>
+
+      <section id="allyoucaneat" class="section ayce">
+        <div class="section-title">
+          <p class="eyebrow">All You Can Eat</p>
+          <h2>Unlimited plates, served with care</h2>
+          <p>
+            Dine in and enjoy our all you can eat menu with fresh nigiri, sashimi, rolls, and hot
+            kitchen specials. Served to your table in rounds to keep every bite perfect.
+          </p>
+        </div>
+        <div class="ayce-grid">
+          <div class="card">
+            <h3>Lunch AYCE</h3>
+            <p>Mon - Fri 12:00 - 15:00</p>
+            <span>€19.90</span>
+          </div>
+          <div class="card">
+            <h3>Dinner AYCE</h3>
+            <p>Daily 18:00 - 22:00</p>
+            <span>€29.90</span>
+          </div>
+          <div class="card">
+            <h3>Kids AYCE</h3>
+            <p>Under 10 years old</p>
+            <span>€12.00</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="reserve" class="section reserve">
+        <div>
+          <p class="eyebrow">Reservations</p>
+          <h2>Book your table</h2>
+          <p>We recommend reservations for all you can eat dining and weekend takeaway pickup.</p>
+        </div>
+        <form class="reserve-form">
+          <label>
+            Name
+            <input type="text" placeholder="Your name" />
+          </label>
+          <label>
+            Email
+            <input type="email" placeholder="you@example.com" />
+          </label>
+          <label>
+            Party size
+            <select>
+              <option>1-2 guests</option>
+              <option>3-4 guests</option>
+              <option>5-6 guests</option>
+              <option>7+ guests</option>
+            </select>
+          </label>
+          <label>
+            Preferred time
+            <input type="datetime-local" />
+          </label>
+          <button class="btn secondary" type="button">Request Reservation</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>Akari Sushi House</strong>
+        <p>12 Lantern Street, City Centre</p>
+        <p>+39 02 1234 5678 · hello@akarisushi.com</p>
+      </div>
+      <div>
+        <p>Follow</p>
+        <p>Instagram · TikTok · Facebook</p>
+      </div>
+    </footer>
+  </body>
+</html>
